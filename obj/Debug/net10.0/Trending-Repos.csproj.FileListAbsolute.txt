@@ -1,0 +1,14 @@
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\bin\Debug\net10.0\trending-repos.exe
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\bin\Debug\net10.0\trending-repos.deps.json
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\bin\Debug\net10.0\trending-repos.runtimeconfig.json
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\bin\Debug\net10.0\trending-repos.dll
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\bin\Debug\net10.0\trending-repos.pdb
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\Trending-Repos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\Trending-Repos.AssemblyInfoInputs.cache
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\Trending-Repos.AssemblyInfo.cs
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\Trending-Repos.csproj.CoreCompileInputs.cache
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\trending-repos.dll
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\refint\trending-repos.dll
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\trending-repos.pdb
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\Trending-Repos.genruntimeconfig.cache
+C:\Users\ZacH\RiderProjects\Trending-Repos\Trending-Repos\obj\Debug\net10.0\ref\trending-repos.dll
